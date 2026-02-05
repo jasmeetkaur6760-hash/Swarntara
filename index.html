@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional business website with modern design">
+    <title>Swarntara - Professional Services</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h2>Swarntara</h2>
+            </div>
+            <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Welcome to Swarntara</h1>
+                <p>Delivering Excellence in Every Project</p>
+                <a href="#contact" class="cta-button">Get Started</a>
+            </div>
+        </section>
+
+        <section id="services">
+            <div class="container">
+                <h2>Our Services</h2>
+                <div class="services-grid">
+                    <div class="service-item">
+                        <h3>🚀 Web Development</h3>
+                        <p>Build modern, responsive websites tailored to your business needs with cutting-edge technologies.</p>
+                    </div>
+                    <div class="service-item">
+                        <h3>💼 Consulting</h3>
+                        <p>Expert guidance to help you make informed decisions and grow your business effectively.</p>
+                    </div>
+                    <div class="service-item">
+                        <h3>📱 Mobile Solutions</h3>
+                        <p>Create powerful mobile applications that engage users and drive results.</p>
+                    </div>
+                    <div class="service-item">
+                        <h3>🎨 UI/UX Design</h3>
+                        <p>Design beautiful, intuitive interfaces that provide exceptional user experiences.</p>
+                    </div>
+                    <div class="service-item">
+                        <h3>☁️ Cloud Services</h3>
+                        <p>Leverage cloud technology to scale your infrastructure and optimize performance.</p>
+                    </div>
+                    <div class="service-item">
+                        <h3>🔒 Security</h3>
+                        <p>Protect your digital assets with comprehensive security solutions and best practices.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about">
+            <div class="container">
+                <h2>About Us</h2>
+                <p>At Swarntara, we are passionate about delivering high-quality solutions that exceed expectations. With years of experience and a dedicated team of professionals, we help businesses achieve their goals through innovative technology and strategic thinking.</p>
+                <p>Our mission is to empower organizations with the tools and expertise they need to succeed in today's digital landscape.</p>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="container">
+                <h2>Contact Us</h2>
+                <form id="contact-form">
+                    <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    <input type="email" id="email" name="email" placeholder="Your Email" required>
+                    <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                    <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+                    <button type="submit">Send Message</button>
+                </form>
+                <div id="form-status"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Swarntara. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#" aria-label="Facebook">Facebook</a>
+                <a href="#" aria-label="Twitter">Twitter</a>
+                <a href="#" aria-label="LinkedIn">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <button id="scroll-top" aria-label="Scroll to top">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
